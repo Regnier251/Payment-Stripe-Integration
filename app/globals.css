@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/*
+ * HashDelivery — design tokens (Tailwind v4 CSS-first config).
+ * Dark-first palette: near-black background (#0A0A0A), indigo accent (#4F46E5).
+ * Each token below generates utilities like bg-background, text-muted, bg-accent…
+ */
+@theme {
+  /* Surfaces & text */
+  --color-background: #0a0a0a;
+  --color-foreground: #ededed;
+  --color-muted: #a1a1aa;
+  --color-card: #101012;
+  --color-border: #26262a;
+
+  /* Brand accent (indigo) */
+  --color-accent: #4f46e5;
+  --color-accent-hover: #6366f1;
+  --color-accent-foreground: #ffffff;
+
+  /* Typography — wired to next/font in app/layout.tsx */
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Subtle radial glow used by hero/placeholder sections */
+.hero-glow {
+  background: radial-gradient(
+    600px circle at 50% -25%,
+    rgb(79 70 229 / 0.16),
+    transparent 65%
+  );
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+::selection {
+  background: rgb(79 70 229 / 0.35);
+  color: #ffffff;
+}
