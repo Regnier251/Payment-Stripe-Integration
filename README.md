@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="https://jpzeelnlrwjeozvqblna.supabase.co/storage/v1/object/public/Resources/HashDelivery.jpeg" alt="HashDelivery+ Logo" width="500" />
+</p>
+
 # HashDelivery
 
 Plataforma de servicios digitales con pagos en línea (**Stripe**) y catálogo gestionado en **Supabase**. Construida capa por capa para aprender cada pieza.
